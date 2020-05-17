@@ -5860,6 +5860,10 @@ button.bg-dark:focus {
   -ms-grid-row-align: stretch !important;
   align-self: stretch !important; }
 
+  #cv_button{
+
+  }
+
 @media (min-width: 576px) {
   .flex-sm-row {
     -webkit-box-orient: horizontal !important;
@@ -9587,6 +9591,12 @@ textarea.form-control {
   -webkit-animation: loader-dash 1.5s ease-in-out infinite;
   animation: loader-dash 1.5s ease-in-out infinite;
   stroke-linecap: round; }
+
+  #cv_button{
+    border: 1px solid #EEBF69;
+    padding: 5px;
+    border-radius: 8px;
+  }
 
 @-webkit-keyframes loader-rotate {
   100% {
