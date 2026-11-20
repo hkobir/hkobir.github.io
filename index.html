@@ -1,430 +1,267 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <title>HKobir - Portpolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Barlow+Condensed:900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-
-    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
-    <link rel="stylesheet" href="css/jquery.timepicker.css">
-
-
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Humayun Kobir — Android Team Lead</title>
+  <meta name="description" content="Humayun Kobir is an Android Team Lead and Senior Software Engineer in Dhaka, building high-performance VPN, eSIM and mobile products with Kotlin and Jetpack Compose.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Humayun Kobir — Android Team Lead">
+  <meta property="og:description" content="Android Team Lead building high-performance VPN, eSIM and mobile products with Kotlin & Jetpack Compose.">
+  <meta property="og:image" content="https://hkobir.github.io/assets/web/hero.jpg">
+  <meta property="og:url" content="https://hkobir.github.io/">
+  <link rel="icon" href="assets/images/profile.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">H. Kobir</a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="oi oi-menu"></span> Menu
-            </button>
 
-            <div class="collapse navbar-collapse" id="ftco-nav">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="work.html" class="nav-link">Work</a></li>
-                    <li class="nav-item"><a href="cv.html" class="nav-link">CV</a></li>
-                    <li class="nav-item"><a href="https://drive.google.com/drive/folders/1jPapBimfqeb9n00BaqR_Os8gQfKFl3at?usp=sharing" class="nav-link">Lecture</a></li>
-                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <!-- END nav -->
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-1 1.84-1.75 3.37-1.75 3.6 0 4.25 2.2 4.25 5.05v6.2h-4v-5.5c0-1.31-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9v5.6H9.5v-11Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6 9-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M4.6 2.3a1 1 0 0 0-.6.93v17.54a1 1 0 0 0 .6.93l9.6-9.7-9.6-9.7Zm10.98 8.29L6.2 1.1l11.8 6.8-2.42 2.69Zm0 2.82 2.42 2.69-11.8 6.8 9.38-9.49Zm4.05-4.04 2.2 1.27a1.58 1.58 0 0 1 0 2.72l-2.2 1.27-2.76-2.63 2.76-2.63Z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Zm0 0v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
 
-    <section id="home-section" class="hero">
-        <h1 class="vr text-center">Kobir</h1>
-        <div class="js-fullheight home-wrap d-flex">
-            <div class="half order-md-last"></div>
-            <div class="half">
-                <div class="home-slider owl-carousel">
-                    <div class="slider-item js-fullheight">
-                        <div class="overlay"></div>
-                        <div class="container-fluid p-0">
-                            <div class="row d-md-flex no-gutters slider-text js-fullheight align-items-center justify-content-end" data-scrollax-parent="true">
-                                <div class="one-third img js-fullheight" style="background-image:url(images/bg_1.jpg);">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="slider-item js-fullheight">
-                        <div class="overlay"></div>
-                        <div class="container-fluid p-0">
-                            <div class="row d-flex no-gutters slider-text js-fullheight align-items-center justify-content-end" data-scrollax-parent="true">
-                                <div class="one-third img js-fullheight" style="background-image:url(images/bg_2.jpg);">
-                                    <div class="overlay"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="ftco-section ftco-intro">
-        <div class="container">
-            <div class="row justify-content-end">
-                <div class="col-md-8">
-                    <h2>Android app <span>Developer</span>, hobbyist programming,IOT and web developing &amp; Founder of <span>HKblog</span></h2>
-                    <p> I have been coding Java for over 3 years (as well as JavaME for 1, web developmrnt for 5, Android for 3 and C# for 1, Java FX for 3 years).Coding is not just my job, but also my passion. 3 years of development experience (apps and tools), with 15 of them being exclusively on the mobile phone.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="services-section py-5 py-md-0">
-        <div class="container">
-            <div class="row no-gutters d-flex">
-                <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-                    <div class="media block-6 services d-block">
-                        <div class="icon"><span><img src="images/android.svg" width="85px" height="85px"/></span></div>
-                        <div class="media-body">
-                            <h3 class="heading mb-3">Android app Development</h3>
-                            <p>	Developing native android apps within local and realtime database according to requirement and demand.</p>
-                        </div>
-                    </div>      
-                </div>
-                <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-                    <div class="media block-6 services active d-block">
-                        <div class="icon"><span class="flaticon-web-programming"></span></div>
-                        <div class="media-body">
-                            <h3 class="heading mb-3">Web App Development</h3>
-                            <p>Based on Laravel Framework and Raw coding.</p>
-                        </div>
-                    </div>    
-                </div>
-                <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-                    <div class="media block-6 services d-block">
-                        <div class="icon"><span class="flaticon-idea"></span></div>
-                        <div class="media-body">
-                            <h3 class="heading mb-3">Graphic Design</h3>
-                            <p>Constructing creative design based on requirement projects.</p>
-                        </div>
-                    </div>      
-                </div>
-                <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-                    <div class="media block-6 services active-2 d-block">
-                        <div class="icon"><img src="images/iot.svg" width="80px" height="80px"/></div>
-                        <div class="media-body">
-                            <h3 class="heading mb-3">IOT</h3>
-                            <p>Construct projects, based on real life impact within hardware and software combination.</p>
-                        </div>
-                    </div>      
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="ftco-section ftco-portfolio">
-        <div class="container-fluid">
-            <div class="row justify-content-center pb-3">
-                <div class="col-md-12 mb-5 heading-section text-center ftco-animate">
-                    <h2 class="mb-5">Latest &amp; <span>Greatest</span></h2>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row no-gutters">
-                <div class="col-md-12 portfolio-wrap">
-                    <div class="row no-gutters align-items-center">
-                        <img src="images/uc.png" width="288px" height="512px"/>
-
-                        <div class="col-md-7">
-                            <div class="text pt-5 pl-0 pl-lg-5 pl-md-4 ftco-animate">
-                                <div class="px-4 px-lg-4">
-                                    <div class="desc">
-                                        <div class="top">
-                                            <span class="subheading">Android-App {12/06/2020}</span>
-                                            <h2 class="mb-4"><a href="work.html">Ummah Companion</a></h2>
-                                        </div>
-                                        <div class="absolute">
-                                            <p>Following the schedule of prayers from anywhere in the world based on location.</p>
-                                            <p><a href="https://play.google.com/store/apps/details?id=com.orbit.ummahnetwork" target="_blank" class="custom-btn">View Details</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="container">
-            <div class="row no-gutters">
-                <div class="col-md-12 portfolio-wrap">
-                    <div class="row no-gutters align-items-center">
-                        <div class="col-md-5 order-md-last img js-fullheight" style="">
-                        <img src="images/ta.png" width="288px" height="512px"/>
-                    </div>
-                        <div class="col-md-7">
-                            <div class="text pt-5 pl-0 pl-lg-5 pl-md-4 ftco-animate">
-                                <div class="px-4 px-lg-4">
-                                    <div class="desc">
-                                        <div class="top">
-                                            <span class="subheading">Android-App {12/06/2018}</span>
-                                            <h2 class="mb-4"><a href="work.html">Travel Assistant</a></h2>
-                                        </div>
-                                        <div class="absolute">
-                                            <p>Binding and organizing daily tour, travelling and event within memory.</p>
-                                            <p><a href="https://play.google.com/store/apps/details?id=com.hk.tourmate" target="_blank" class="custom-btn">View Details</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-       <div class="container">
-            <div class="row no-gutters">
-                <div class="col-md-12 portfolio-wrap">
-                    <div class="row no-gutters align-items-center">
-                       
-                            <img src="images/at.png" width="288px" height="512px"/>
-                       
-                        <div class="col-md-7">
-                            <div class="text pt-5 pr-md-5 ftco-animate">
-                                <div class="px-4 px-lg-4">
-                                    <div class="desc">
-                                        <div class="top">
-                                            <span class="subheading">Android-Application {12/06/2020}</span>
-                                            <h2 class="mb-4"><a href="work.html">Attendance Tracker</a></h2>
-                                        </div>
-                                        <div class="absolute">
-                                            <p>In this app, added several attendance related options, such as creating detailed attendance reports, and easily sharing.</p>
-                                            <p><a href="https://play.google.com/store/apps/details?id=com.hk.attendance_tracker" target="_blank" class="custom-btn">View details</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row no-gutters">
-                <div class="col-md-12 portfolio-wrap">
-                    <div class="row no-gutters align-items-center">
-                         <div class="col-md-5 order-md-last img js-fullheight" style="">
-                            <img src="images/enote.png" width="288px" height="512px"/>
-                        </div>
-                        <div class="col-md-7">
-                            <div class="text pt-5 pl-md-5 pl-md-4 ftco-animate">
-                                <div class="px-4 px-lg-4">
-                                    <div class="desc">
-                                        <div class="top">
-                                            <span class="subheading">Android-App {12/06/2018}</span>
-                                            <h2 class="mb-4"><a href="work.html">Daily Expense Note</a></h2>
-                                        </div>
-                                        <div class="absolute">
-                                            <p>Store daily expenses parameter with document and date wise filtering and retrieve respectively.</p>
-                                            <p><a href="https://play.google.com/store/apps/details?id=com.hk.dailyexpensenote" target="_blank" class="custom-btn">View Details</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row no-gutters">
-                <div class="col-md-12 portfolio-wrap">
-                    <div class="row no-gutters align-items-center">
-                        
-                            <img src="images/notemate.png" width="288px" height="512px"/>
-                      
-                        <div class="col-md-7">
-                            <div class="text pt-5 pl-md-5 pl-md-4 ftco-animate">
-                                <div class="px-4 px-lg-4">
-                                    <div class="desc">
-                                        <div class="top">
-                                            <span class="subheading">Android-App {12/06/2021}</span>
-                                            <h2 class="mb-4"><a href="work.html">Note Mate</a></h2>
-                                        </div>
-                                        <div class="absolute">
-                                            <p>Tracked and save daily note and territory more effective way. In order to gain add, edit, delete task based on MVVM, Room, and Live data.</p>
-                                            <p><a href="https://play.google.com/store/apps/details?id=com.hk.todo" target="_blank" class="custom-btn">View Details</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row no-gutters">
-                <div class="col-md-12 portfolio-wrap">
-                    <div class="row no-gutters align-items-center">
-                        <div class="col-md-5 order-md-last img js-fullheight" style="">
-                             <img src="images/vehicle.svg" width="400px" height="500px"/>
-                      </div>
-                        <div class="col-md-7">
-                            <div class="text pt-5 pl-md-5 pl-md-4 ftco-animate">
-                                <div class="px-4 px-lg-4">
-                                    <div class="desc">
-                                        <div class="top">
-                                            <span class="subheading">IoT Based Android-app {12/09/2019}</span>
-                                            <h2 class="mb-4"><a href="work.html">Autumated Vehicle Detection</a></h2>
-                                        </div>
-                                        <div class="absolute">
-                                            <p>An IOT based android app whereby vehicle license might be identify within automated process. In this case, sensor sense vehicle and handover information to app;</p>
-                                            <p><a href="https://github.com/hkobir/project-showcase/tree/main/Vehicle%20Detec" target="_blank" class="custom-btn">View Details</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="container">
-            <div class="row no-gutters">
-              <div class="col-md-12 portfolio-wrap">
-                <div class="row no-gutters align-items-center">
-                 
-                    <img src="images/kshop.svg" width="500px" height="600px"/>
-               
-                <div class="col-md-7">
-                    <div class="text pt-5 pr-md-5 ftco-animate">
-                      <div class="px-4 px-lg-4">
-                        <div class="desc">
-                          <div class="top">
-                            <span class="subheading">Android-Application {12/06/2019}</span>
-                            <h2 class="mb-4"><a href="work.html">KShop(E-commerce app)</a></h2>
-                        </div>
-                        <div class="absolute">
-                            <p>An ecommerce android app to manage both admin and customer to bying daily
-                            necessary items and completing order to deliverying process effeciently.</p>
-                            <p><a href="https://github.com/hkobir/project-showcase/tree/main/Kshope" class="custom-btn" target="_blank">View details</a></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="index.html">Humayun Kobir</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+      <nav>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-</div>
-</div>
-</div>
- <div class="container-fluid px-0 portfolio-entry">
-            <div class="row no-gutters d-xl-flex justify-content-end text-wrapper">
-                <div class="one-half img js-fullheight" style="background-image: url('images/work-2.png');"></div>
-                <div class="one-half half-text d-flex justify-content-end align-items-center ftco-animate">
-                    <div class="text align-items-center d-flex">
-                        <div class="desc pt-5 pl-4 pr-4 pt-lg-0 pl-lg-5 pl-xl-0 pr-xl-0">
-                            <div class="top">
-                                <span class="subheading">Web-Application {12/06/2019}</span>
-                                <h2 class="mb-4"><a href="work.html">Transport</a></h2>
-                            </div>
-                            <div class="absolute">
-                                <p>An effecient way to find out route and local 
-                                transport within Dhaka city.</p>
-                                <p><a href="#" class="custom-btn">View Site</a></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-</section>
+  </header>
 
-<footer class="ftco-footer ftco-section">
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__text">
+            <span class="hero__role">Android Team Lead · Kolpolok</span>
+            <h1 class="h1">Hi, I am<br>Humayun Kobir.</h1>
+            <p class="lead">A Dhaka-based Android engineer with 5+ years of experience building fast, secure, production apps with Kotlin &amp; Jetpack Compose.</p>
+          </div>
+          <div class="actions">
+            <a class="btn" href="#contact">Contact me <span class="btn__dot"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/hkobir" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+            <a class="icon-btn" href="https://github.com/hkobir" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+          </div>
+        </div>
+        <div class="hero__photo">
+          <img src="assets/web/hero.jpg" alt="Portrait of Humayun Kobir" width="933" height="1400" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured projects ===== -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="h2">Featured Projects</h2>
+          <p class="lead">Here are some of the selected projects that showcase my passion for building secure, scalable and polished mobile experiences.</p>
+        </div>
+
+        <div class="projects">
+
+          <!-- Symlex VPN -->
+          <article class="project reveal">
+            <div class="project__media">
+              <span class="tag">Kolpolok Technologies</span>
+              <img src="assets/screenshots/symlex_vpn_mobile_app_android.webp" alt="Symlex VPN Android app home screen" width="1080" height="1920" loading="lazy">
+            </div>
+            <div class="project__body">
+              <div class="project__title">
+                <img src="assets/screenshots/ic_launcher-symlex.png" alt="" width="44" height="44" loading="lazy">
+                <h3 class="h3">Symlex VPN</h3>
+              </div>
+              <p class="small">A high-performance VPN application with multiple protocols and advanced features. I lead continuous improvement of Symlex VPN and its partner-facing SDK — performance optimization, code quality and new feature development.</p>
+              <div class="chips">
+                <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">sing-box / libbox</span><span class="chip">VPNService</span><span class="chip">JNI</span><span class="chip">SymlexSDK</span>
+              </div>
+              <div class="info">
+                <h4>Project info</h4>
+                <div class="info__row"><span>Company</span><span>Kolpolok Technologies</span></div>
+                <div class="info__row"><span>Year</span><span>2022 — Present</span></div>
+                <div class="info__row"><span>Role</span><span>Android Team Lead</span></div>
+              </div>
+              <div class="links">
+                <a class="link" href="https://play.google.com/store/apps/details?id=app.kismyo.vpn&amp;hl=en&amp;gl=US" target="_blank" rel="noopener">Google Play <svg><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- RexVPN -->
+          <article class="project reveal">
+            <div class="project__media">
+              <span class="tag">Kolpolok Technologies</span>
+              <img src="assets/screenshots/rex_vpn_android_app.webp" alt="RexVPN Android app connection screen" width="1242" height="2208" loading="lazy">
+            </div>
+            <div class="project__body">
+              <div class="project__title">
+                <img src="assets/screenshots/ic_launcher-rexvpn.png" alt="" width="44" height="44" loading="lazy">
+                <h3 class="h3">RexVPN</h3>
+              </div>
+              <p class="small">A privacy-first VPN app for Android phones and Android TV — secure, one-tap connections to global servers with a clean, focused experience on both the small and the big screen.</p>
+              <div class="chips">
+                <span class="chip">Kotlin</span><span class="chip">Android TV</span><span class="chip">VPNService</span>
+              </div>
+              <div class="info">
+                <h4>Project info</h4>
+                <div class="info__row"><span>Company</span><span>Kolpolok Technologies</span></div>
+                <div class="info__row"><span>Platform</span><span>Android Mobile &amp; TV</span></div>
+                <div class="info__row"><span>Role</span><span>Android Engineer</span></div>
+              </div>
+              <div class="links">
+                <a class="link" href="https://play.google.com/store/apps/details?id=com.rexvpn.android" target="_blank" rel="noopener">Google Play <svg><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- VeliSim -->
+          <article class="project reveal">
+            <div class="project__media">
+              <span class="tag">Kolpolok Technologies</span>
+              <img src="assets/screenshots/velisim_mobile_app_android.webp" alt="VeliSim Android app showing an eSIM data plan" width="333" height="592" loading="lazy">
+            </div>
+            <div class="project__body">
+              <div class="project__title">
+                <img src="assets/screenshots/ic_launcher-velisim.png" alt="" width="44" height="44" loading="lazy">
+                <h3 class="h3">VeliSim</h3>
+              </div>
+              <p class="small">An Android app that combines eSIM data plans and virtual phone number rental in one place — eSIM plans by country and region, and local numbers rented by country. Built as a multi-module Clean Architecture app: one app module on top of separate feature modules (esim, local-number) and four shared core modules (ui, network, database, common).</p>
+              <div class="chips">
+                <span class="chip">Compose · Material 3</span><span class="chip">Navigation Compose</span><span class="chip">Coroutines · StateFlow</span><span class="chip">Retrofit 3 · OkHttp 5</span><span class="chip">Room</span><span class="chip">DataStore</span><span class="chip">MMKV</span>
+              </div>
+              <div class="info">
+                <h4>Project info</h4>
+                <div class="info__row"><span>Company</span><span>Kolpolok Technologies</span></div>
+                <div class="info__row"><span>Architecture</span><span>Multi-module · MVVM</span></div>
+                <div class="info__row"><span>Role</span><span>Android Team Lead</span></div>
+              </div>
+              <div class="links">
+                <a class="link" href="https://play.google.com/store/apps/details?id=com.kolpolok.velisim" target="_blank" rel="noopener">Google Play <svg><use href="#i-arrow"/></svg></a>
+                <a class="link" href="assets/screenshots/veli_sim_architecture.png" target="_blank" rel="noopener">View architecture <svg><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ummah Companion -->
+          <article class="project reveal">
+            <div class="project__media">
+              <span class="tag tag--accent">Personal Project</span>
+              <img src="assets/screenshots/ummah_companion_mobile_app.webp" alt="Ummah Companion app showing prayer times" width="1080" height="1920" loading="lazy">
+            </div>
+            <div class="project__body">
+              <div class="project__title">
+                <img src="assets/web/uc-logo.png" alt="" width="44" height="44" loading="lazy" style="background:#0f2a22">
+                <h3 class="h3">Ummah Companion — Prayer Times</h3>
+              </div>
+              <p class="small">Prayer times, beautifully minimal. A live countdown to the next prayer with location-aware timings and Hijri dates. Shipped on Android, with a native iOS version built in Swift sharing the same design.</p>
+              <div class="chips">
+                <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Swift</span><span class="chip">Location</span>
+              </div>
+              <div class="info">
+                <h4>Project info</h4>
+                <div class="info__row"><span>Type</span><span>Personal project</span></div>
+                <div class="info__row"><span>Platform</span><span>Android · iOS</span></div>
+                <div class="info__row"><span>Role</span><span>Designer &amp; Developer</span></div>
+              </div>
+              <div class="links">
+                <a class="link" href="https://play.google.com/store/apps/details?id=com.orbit.ummahnetwork" target="_blank" rel="noopener">Google Play <svg><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IoT Vehicle Detection -->
+          <article class="project reveal">
+            <div class="project__media project__media--wide">
+              <span class="tag tag--accent">Research</span>
+              <img src="assets/screenshots/iot_based_vehicle_licence_detection.png" alt="Model vehicles on a test track used for the automated vehicle detection prototype" width="600" height="400" loading="lazy">
+            </div>
+            <div class="project__body">
+              <h3 class="h3">Automated Vehicle Detection</h3>
+              <p class="small">An IoT-based Android app that identifies vehicle licenses through an automated process. Sensors detect an approaching vehicle and hand the information over to the app, which processes and records it — no manual checking needed.</p>
+              <div class="chips">
+                <span class="chip">Android</span><span class="chip">Java</span><span class="chip">IoT Sensors</span>
+              </div>
+              <div class="info">
+                <h4>Project info</h4>
+                <div class="info__row"><span>Type</span><span>Personal research project</span></div>
+                <div class="info__row"><span>Year</span><span>2019</span></div>
+                <div class="info__row"><span>Role</span><span>Researcher &amp; Developer</span></div>
+              </div>
+              <div class="links">
+                <a class="link" href="https://github.com/hkobir/project-showcase/tree/main/Vehicle%20Detect" target="_blank" rel="noopener">App demo <svg><use href="#i-github"/></svg></a>
+                <a class="link" href="https://drive.google.com/file/d/17WxlxzzeYl0jp5wYhjWotUFlq0X-tLsq/view?usp=drivesdk" target="_blank" rel="noopener">Video showcase <svg><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section">
+      <div class="container split reveal">
+        <h2 class="h2">About Me</h2>
+        <div>
+          <p class="h3">I am an Android Team Lead based in Dhaka, building VPN &amp; eSIM products used worldwide.</p>
+          <p class="small">I'm a Senior Software Engineer II and Android Team Lead at Kolpolok Technologies, with a CSE degree from Stamford University Bangladesh. I work across the full Android stack — Kotlin, Jetpack Compose, Clean Architecture, modularization and native library integration — and I enjoy mentoring engineers and turning product goals into robust, elegant software with real business value.</p>
+          <div><a class="link" href="about.html">More about me <svg><use href="#i-arrow"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="container split reveal">
+        <div class="contact__left">
+          <h2 class="h2">Let's Connect</h2>
+          <div>
+            <p class="small">Say hello at <a href="mailto:hkobir10@gmail.com">hkobir10@gmail.com</a></p>
+            <p class="small">For more info, here's my <a href="reference/Humayun_Kobir_Resume_2026.pdf" target="_blank" rel="noopener">resume</a></p>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/hkobir" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+            <a href="https://github.com/hkobir" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+            <a href="mailto:hkobir10@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+            <a href="reference/Humayun_Kobir_Resume_2026.pdf" target="_blank" rel="noopener" aria-label="Resume"><svg><use href="#i-doc"/></svg></a>
+          </div>
+        </div>
+        <form class="form" id="contact-form">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject"></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn btn--plain" type="submit">Submit</button>
+          <p class="form__note">Submitting opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
     <div class="container">
-        <div class="row mb-5">
-            <div class="col-md">
-                <div class="ftco-footer-widget mb-4">
-                    <h2 class="ftco-heading-2">Find me</h2>
-                    <p>Coding is not just my job, but also my passion.<br />
-                    3 years of development experience (apps and tools).</p>
-                    <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
-                        <li class="ftco-animate"><a href="https://twitter.com/Hkobir11" target="_blank"><span class="icon-twitter"></span></a></li>
-                        <li class="ftco-animate"><a href="http://www.facebook.com/hkobiir" target="_blank"><span class="icon-facebook"></span></a></li>
-                        <li class="ftco-animate"><a href="https://www.linkedin.com/in/hkobir/" target="_blank"><span class="icon-linkedin"></span></a></li>
-                        <li class="ftco-animate"><a href="http://github.com/hkobir" target="_blank"><span class="icon-github"></span></a></li>
-                        <li class="ftco-animate"><a href="https://stackoverflow.com/users/10144049/humayun-kobir" target="_blank"><span class="icon-stack-overflow"></span></a></li>
-
-                    </ul>
-                </div>
-            </div>
-
-            <div class="col-md">
-                <div class="ftco-footer-widget mb-4">
-                    <h2 class="ftco-heading-2">Have a Questions?</h2>
-                    <div class="block-23 mb-3">
-                        <ul>
-                            <li><span class="icon icon-map-marker"></span><span class="text">1219 Residential area, Malibagh, Dhaka, Bangladesh</span></li>
-                            <li><a href="#"><span class="icon icon-phone"></span><span class="text">+880 1905898067</span></a></li>
-                            <li><a href="#"><span class="icon icon-envelope"></span><span class="text">hkobir@programmer.net</span></a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-12 text-center">
-
-                <p>
-                    Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved<i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="http://www.facebook.com/hkobiir" target="_blank">HKobir</a>
-                </p>
-
-            </div>
-        </div>
+      <span>© <span data-year>2026</span> Humayun Kobir</span>
+      <span>Dhaka, Bangladesh</span>
     </div>
-</footer>
+  </footer>
 
-
-
-<!-- loader -->
-<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-<script src="js/jquery.min.js"></script>
-<script src="js/jquery-migrate-3.0.1.min.js"></script>
-<script src="js/popper.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/jquery.easing.1.3.js"></script>
-<script src="js/jquery.waypoints.min.js"></script>
-<script src="js/jquery.stellar.min.js"></script>
-<script src="js/owl.carousel.min.js"></script>
-<script src="js/jquery.magnific-popup.min.js"></script>
-<script src="js/aos.js"></script>
-<script src="js/jquery.animateNumber.min.js"></script>
-<script src="js/scrollax.min.js"></script>
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
-<script src="js/google-map.js"></script>
-<script src="js/main.js"></script>
-
-
+  <script src="js/main.js"></script>
 </body>
 </html>

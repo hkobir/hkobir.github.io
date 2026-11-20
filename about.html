@@ -1,232 +1,215 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>HKobir - Portpolio</title>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-  <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Barlow+Condensed:900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-  <link rel="stylesheet" href="css/animate.css">
-
-  <link rel="stylesheet" href="css/owl.carousel.min.css">
-  <link rel="stylesheet" href="css/owl.theme.default.min.css">
-  <link rel="stylesheet" href="css/magnific-popup.css">
-
-  <link rel="stylesheet" href="css/aos.css">
-
-  <link rel="stylesheet" href="css/ionicons.min.css">
-
-  <link rel="stylesheet" href="css/bootstrap-datepicker.css">
-  <link rel="stylesheet" href="css/jquery.timepicker.css">
-
-
-  <link rel="stylesheet" href="css/flaticon.css">
-  <link rel="stylesheet" href="css/icomoon.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Humayun Kobir</title>
+  <meta name="description" content="Humayun Kobir is an Android Team Lead and Senior Software Engineer in Dhaka, building high-performance VPN, eSIM and mobile products with Kotlin and Jetpack Compose.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Humayun Kobir — Android Team Lead">
+  <meta property="og:description" content="Android Team Lead building high-performance VPN, eSIM and mobile products with Kotlin & Jetpack Compose.">
+  <meta property="og:image" content="https://hkobir.github.io/assets/web/hero.jpg">
+  <meta property="og:url" content="https://hkobir.github.io/about.html">
+  <link rel="icon" href="assets/images/profile.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">H. Kobir</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="oi oi-menu"></span> Menu
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-1 1.84-1.75 3.37-1.75 3.6 0 4.25 2.2 4.25 5.05v6.2h-4v-5.5c0-1.31-.03-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9v5.6H9.5v-11Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6 9-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M4.6 2.3a1 1 0 0 0-.6.93v17.54a1 1 0 0 0 .6.93l9.6-9.7-9.6-9.7Zm10.98 8.29L6.2 1.1l11.8 6.8-2.42 2.69Zm0 2.82 2.42 2.69-11.8 6.8 9.38-9.49Zm4.05-4.04 2.2 1.27a1.58 1.58 0 0 1 0 2.72l-2.2 1.27-2.76-2.63 2.76-2.63Z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Zm0 0v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="index.html">Humayun Kobir</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg><use href="#i-menu"/></svg>
       </button>
-
-      <div class="collapse navbar-collapse" id="ftco-nav">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item active"><a href="about.html" class="nav-link">About</a></li>
-          <li class="nav-item"><a href="work.html" class="nav-link">Work</a></li>
-          <li class="nav-item"><a href="cv.html" class="nav-link">CV</a></li>
-          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      <nav>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
-  </nav>
-  <!-- END nav -->
+  </header>
 
-  <section class="hero-wrap hero-wrap-2 js-fullheight" style="background-image: url('images/bg_3.jpg');" data-stellar-background-ratio="0.5">
-    <div class="overlay"></div>
-    <div class="container">
-      <div class="row no-gutters slider-text js-fullheight align-items-end">
-        <div class="col-md-9 ftco-animate pb-5">
-          <h2 class="mb-3 bread">About Me</h2>
-          <p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home <i class="ion-ios-arrow-forward"></i></a></span> <span>About me <i class="ion-ios-arrow-forward"></i></span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="ftco-section ftco-intro">
-    <div class="container">
-      <div class="row justify-content-end">
-        <div class="col-md-4 d-flex">
-          <div class="img" style="background-image: url('images/bg_2.jpg')"></div>
-        </div>
-
-        <div class="col-md-8">
-          <h2>Android app <span>Developer</span>, hobbyist programming,IOT and web developing &amp; Founder of <span>HKblog</span></h2>
-          <p> I have been coding Java for over 3 years (as well as JavaME for 1, web developmrnt for 5, Android for 3 and C# for 1, Java FX for 3 years).Coding is not just my job, but also my passion. 3 years of development experience (apps and tools), with 15 of them being exclusively on the mobile phone.</p>
-          <p><a href="contact.html" class="btn btn-primary">Contact Me</a></p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="services-section py-5 py-md-0">
-    <div class="container">
-      <div class="row no-gutters d-flex">
-        <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-          <div class="media block-6 services d-block">
-            <div class="icon"><span><img src="images/android.svg" width="85px" height="85px"/></span></div>
-            <div class="media-body">
-              <h3 class="heading mb-3">Android app Development</h3>
-              <p>	Developing native android apps within local and realtime database according to requirement and demand.</p>
-            </div>
-          </div>      
-        </div>
-        <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-          <div class="media block-6 services active d-block">
-            <div class="icon"><span class="flaticon-web-programming"></span></div>
-            <div class="media-body">
-              <h3 class="heading mb-3">Web App Development</h3>
-              <p>Based on Laravel Framework and Raw coding.</p>
-            </div>
-          </div>    
-        </div>
-        <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-          <div class="media block-6 services d-block">
-            <div class="icon"><span class="flaticon-idea"></span></div>
-            <div class="media-body">
-              <h3 class="heading mb-3">Graphic Design</h3>
-              <p>Constructing creative design based on requirement projects.</p>
-            </div>
-          </div>      
-        </div>
-        <div class="col-md-6 col-lg-3 d-flex align-self-stretch ftco-animate">
-          <div class="media block-6 services active-2 d-block">
-            <div class="icon"><img src="images/iot.svg" width="80px" height="80px"/></div>
-            <div class="media-body">
-              <h3 class="heading mb-3">IOT</h3>
-              <p>Construct projects, based on real life impact within hardware and software combination.</p>
-            </div>
-          </div>      
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="testimony-section">
-    <div class="container">
-      <div class="row ftco-animate justify-content-center">
-        <div class="col-md-5 d-flex">
-          <div class="testimony-img" style="background-image: url(images/bg_2.jpg);"></div>
-        </div>
-        <div class="col-md-7 py-5 pl-md-5">
-          <div class="heading-section heading-section-white pt-4 ftco-animate">
-            <h2 class="mb-0">MD. Humayun Kobir</h2>
-          </div>
-          <div class="carousel-testimony owl-carousel ftco-owl">
-            <div class="item">
-              <div class="testimony-wrap pb-4">
-                <div class="d-flex">
-                  <div class="user-img">
-                    <img src="images/android.svg" width="85px" height="85px"/>
-                  </div>
-                  <div class="pos ml-3">
-                    <p class="name">Developer</p>
-                    <span class="position">(Mobile application)</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-
+  <main>
+    <!-- ===== Intro ===== -->
+    <section class="section section--first">
+      <div class="container split">
+        <h1 class="h1">About Me</h1>
+        <div>
+          <p class="h3">I am an Android Team Lead based in Dhaka, with 5+ years of shipping production mobile products.</p>
+          <p class="small">I'm a Senior Software Engineer II and Android Team Lead at Kolpolok Technologies, where I lead Android development across local and international projects — VPN, eCommerce, VMS and VTS platforms, including Symlex VPN and its partner-facing SDK. I own architecture, scalability, security and release quality, run code reviews and design discussions, and mentor engineers.</p>
+          <p class="small">My recent focus is multi-protocol VPN systems and reusable SDKs, working across the full Android stack — Kotlin, Jetpack Compose, Clean Architecture, modularization and native library integration (sing-box, libbox). My interests lie in IoT and mobile applications, and I'm passionate about building robust, elegant, future-ready software with real business value.</p>
+          <div class="actions">
+            <a class="btn" href="reference/Humayun_Kobir_Resume_2026.pdf" download>Download resume <span class="btn__dot"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/hkobir" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+            <a class="icon-btn" href="https://github.com/hkobir" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="ftco-section ftco-intro bg-light">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-md-10 text-center">
-          <h2 class="mb-0 font-primary">I've done work of <span class="number" data-number="20th">0</span> Projects</h2>
-        </div>
+    <div class="container reveal">
+      <div class="about-photo">
+        <img src="assets/web/about.jpg" alt="Humayun Kobir in a grey blazer" width="1067" height="1600" loading="lazy">
       </div>
     </div>
-  </section>
 
-  <footer class="ftco-footer ftco-section">
-    <div class="container">
-      <div class="row mb-5">
-        <div class="col-md">
-          <div class="ftco-footer-widget mb-4">
-            <h2 class="ftco-heading-2">Find me</h2>
-            <p>Coding is not just my job, but also my passion.<br />
-            3 years of development experience (apps and tools).</p>
-            <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
-              <li class="ftco-animate"><a href="https://twitter.com/Hkobir11" target="_blank"><span class="icon-twitter"></span></a></li>
-              <li class="ftco-animate"><a href="http://www.facebook.com/hkobiir" target="_blank"><span class="icon-facebook"></span></a></li>
-              <li class="ftco-animate"><a href="https://www.linkedin.com/in/hkobir/" target="_blank"><span class="icon-linkedin"></span></a></li>
-              <li class="ftco-animate"><a href="http://github.com/hkobir" target="_blank"><span class="icon-github"></span></a></li>
-              <li class="ftco-animate"><a href="https://stackoverflow.com/users/10144049/humayun-kobir" target="_blank"><span class="icon-stack-overflow"></span></a></li>
+    <section class="section section--first">
+      <div class="container reveal">
+        <div class="stats">
+          <div class="stat"><strong>5+</strong><span>Years building Android apps</span></div>
+          <div class="stat"><strong>4</strong><span>Production apps on Google Play</span></div>
+          <div class="stat"><strong>5</strong><span>Awards at Kolpolok</span></div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ===== Capabilities ===== -->
+    <section class="section">
+      <div class="container split reveal">
+        <h2 class="h2">My Capabilities</h2>
+        <div>
+          <p class="small">I'm always looking to add more skills. These are the tools and practices I use every day to build, scale and ship Android products.</p>
+          <div class="cap-group">
+            <h4>Languages</h4>
+            <div class="pills"><span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">Swift</span><span class="pill">C / C++</span><span class="pill">XML</span></div>
+          </div>
+          <div class="cap-group">
+            <h4>Android</h4>
+            <div class="pills"><span class="pill">Jetpack Compose</span><span class="pill">Coroutines · Flow</span><span class="pill">RxJava</span><span class="pill">Hilt / DI</span><span class="pill">Room</span><span class="pill">DataStore</span><span class="pill">WorkManager</span><span class="pill">VPNService</span><span class="pill">JNI / AIDL</span></div>
+          </div>
+          <div class="cap-group">
+            <h4>Architecture</h4>
+            <div class="pills"><span class="pill">Clean Architecture</span><span class="pill">MVVM · MVI</span><span class="pill">Modularization</span><span class="pill">SDK Design</span><span class="pill">SOLID</span></div>
+          </div>
+          <div class="cap-group">
+            <h4>Tools &amp; Backend</h4>
+            <div class="pills"><span class="pill">Gradle (KTS)</span><span class="pill">Git · GitHub</span><span class="pill">CI/CD</span><span class="pill">Firebase</span><span class="pill">Crashlytics</span><span class="pill">Maven Central</span><span class="pill">REST · Retrofit</span><span class="pill">JUnit · Espresso</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section">
+      <div class="container split reveal">
+        <h2 class="h2">My Experience</h2>
+        <div class="timeline">
+          <div class="job">
+            <div class="job__head"><h3 class="job__title">Team Lead, Android · Senior Software Engineer II</h3><span class="job__date">Aug 2025 — Present</span></div>
+            <span class="job__org">Kolpolok Technologies</span>
+            <ul>
+              <li>Lead Android development across VPN, eCommerce, VMS and VTS platforms — including Symlex VPN and its partner-facing SDK — owning architecture, security, protocol integration and release quality.</li>
+              <li>Set technical direction, run code reviews and design discussions, and mentor engineers.</li>
+              <li>Modernize the codebase with Kotlin, Compose, Clean Architecture and modularization; deliver measurable performance and stability gains via Crashlytics and analytics.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <div class="job__head"><h3 class="job__title">Senior Software Engineer I</h3><span class="job__date">Aug 2024 — Jul 2025</span></div>
+            <span class="job__org">Kolpolok Technologies</span>
+            <ul>
+              <li>Owned continuous improvement of Symlex VPN — multi-protocol support, performance optimization and high-impact features.</li>
+              <li>Built reusable Android components with the SymlexSDK library and set up the team's Gradle/KTS publishing workflow.</li>
+              <li>Mentored junior developers and partnered with designers and QA to ship polished releases.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <div class="job__head"><h3 class="job__title">Software Engineer · Android</h3><span class="job__date">May 2022 — Aug 2024</span></div>
+            <span class="job__org">Kolpolok Technologies</span>
+            <ul>
+              <li>Built multi-protocol VPN clients (Symlex VPN, PIX VPN) with sing-box / libbox integration, split tunneling and Clash-mode controls.</li>
+              <li>Shipped a JNI-backed authentication system to harden the VPN app against reverse engineering.</li>
+              <li>Migrated legacy XML screens to Jetpack Compose and introduced Hilt, Room, DataStore and a modular architecture.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <div class="job__head"><h3 class="job__title">Mobile Application Developer · Android</h3><span class="job__date">Jan 2021 — May 2022</span></div>
+            <span class="job__org">Inspiring Bangladesh Ltd.</span>
+            <ul>
+              <li>Developed a social-good Android app spotlighting inspirational Bangladeshi stories worldwide, with a voucher-driven engagement loop.</li>
+              <li>Built advanced features and improved performance and UX polish with designers, QA and developers.</li>
             </ul>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="col-md">
-          <div class="ftco-footer-widget mb-4">
-            <h2 class="ftco-heading-2">Have a Questions?</h2>
-            <div class="block-23 mb-3">
-              <ul>
-                <li><span class="icon icon-map-marker"></span><span class="text">Dhaka, Bangladesh</span></li>
-                <li><a href="#"><span class="icon icon-phone"></span><span class="text">+880 1905898067</span></a></li>
-                <li><a href="#"><span class="icon icon-envelope"></span><span class="text">hkobir@programmer.net</span></a></li>
-              </ul>
-            </div>
+    <!-- ===== Education & awards ===== -->
+    <section class="section">
+      <div class="container split reveal">
+        <h2 class="h2">Education &amp; Awards</h2>
+        <div>
+          <div class="info list-rows">
+            <h4>Education</h4>
+            <div class="info__row"><span>B.Sc. in Computer Science &amp; Engineering</span><span>Stamford University Bangladesh<br>2016 — 2020 · CGPA 3.76</span></div>
+          </div>
+          <div class="info list-rows">
+            <h4>Awards</h4>
+            <div class="info__row"><span>Office Olympics Winner</span><span>Kolpolok · 2025</span></div>
+            <div class="info__row"><span>Best Performance Award</span><span>Kolpolok · 2023, 2024</span></div>
+            <div class="info__row"><span>Rising Star Award</span><span>Kolpolok · 2022</span></div>
+            <div class="info__row"><span>Punctuality &amp; Discipline Award</span><span>Kolpolok</span></div>
+          </div>
+          <div class="info list-rows">
+            <h4>Certifications</h4>
+            <div class="info__row"><span>Associate Member, IEB</span><span>ID A24087 · 2022 — 2026</span></div>
+            <div class="info__row"><span>Mobile App Development (Android)</span><span>SEIP / BITM</span></div>
+            <div class="info__row"><span>Java SE 7 Programmer II</span><span>Oracle</span></div>
           </div>
         </div>
       </div>
-      <div class="row">
-        <div class="col-md-12 text-center">
+    </section>
 
-          <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-            Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved<i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="index.html" target="_blank">HKobir</a>
-
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="container split reveal">
+        <div class="contact__left">
+          <h2 class="h2">Let's Connect</h2>
+          <div>
+            <p class="small">Say hello at <a href="mailto:hkobir10@gmail.com">hkobir10@gmail.com</a></p>
+            <p class="small">For more info, here's my <a href="reference/Humayun_Kobir_Resume_2026.pdf" target="_blank" rel="noopener">resume</a></p>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/hkobir" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+            <a href="https://github.com/hkobir" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+            <a href="mailto:hkobir10@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+            <a href="reference/Humayun_Kobir_Resume_2026.pdf" target="_blank" rel="noopener" aria-label="Resume"><svg><use href="#i-doc"/></svg></a>
           </div>
         </div>
+        <form class="form" id="contact-form">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject"></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn btn--plain" type="submit">Submit</button>
+          <p class="form__note">Submitting opens your email app with the message ready to send.</p>
+        </form>
       </div>
-    </footer>
+    </section>
+  </main>
 
+  <footer class="footer">
+    <div class="container">
+      <span>© <span data-year>2026</span> Humayun Kobir</span>
+      <span>Dhaka, Bangladesh</span>
+    </div>
+  </footer>
 
-
-    <!-- loader -->
-    <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-    <script src="js/jquery.min.js"></script>
-    <script src="js/jquery-migrate-3.0.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.easing.1.3.js"></script>
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.stellar.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/jquery.animateNumber.min.js"></script>
-    <script src="js/scrollax.min.js"></script>
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
-    <script src="js/google-map.js"></script>
-    <script src="js/main.js"></script>
-
-  </body>
-  </html>
+  <script src="js/main.js"></script>
+</body>
+</html>
