@@ -3,16 +3,30 @@
   const nav = document.querySelector(".nav");
   const toggle = document.querySelector(".nav__toggle");
   if (nav && toggle) {
-    toggle.addEventListener("click", () => {
-      const open = nav.classList.toggle("is-open");
+    const icon = toggle.querySelector("use");
+    const setOpen = (open) => {
+      nav.classList.toggle("is-open", open);
       toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      if (icon) icon.setAttribute("href", open ? "#i-close" : "#i-menu");
+    };
+    toggle.addEventListener("click", () => setOpen(!nav.classList.contains("is-open")));
+    nav.querySelectorAll(".nav__links a").forEach((a) => a.addEventListener("click", () => setOpen(false)));
+    // Close on tap outside the header
+    document.addEventListener("click", (e) => {
+      if (nav.classList.contains("is-open") && !nav.contains(e.target)) setOpen(false);
     });
-    nav.querySelectorAll(".nav__links a").forEach((a) =>
-      a.addEventListener("click", () => {
-        nav.classList.remove("is-open");
-        toggle.setAttribute("aria-expanded", "false");
-      })
-    );
+    // Close on Escape and return focus to the toggle
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    // Reset when the viewport grows to desktop (e.g. tablet rotation)
+    const desktop = window.matchMedia("(min-width: 901px)");
+    const onChange = () => desktop.matches && setOpen(false);
+    desktop.addEventListener ? desktop.addEventListener("change", onChange) : desktop.addListener(onChange);
   }
 
   // Reveal on scroll
