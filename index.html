@@ -14,7 +14,9 @@
   <link rel="icon" href="assets/images/profile.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -64,7 +66,7 @@
           </div>
         </div>
         <div class="hero__photo">
-          <img src="assets/web/hero.jpg" alt="Portrait of Humayun Kobir" width="933" height="1400" fetchpriority="high">
+          <img src="assets/web/hero-720.webp" srcset="assets/web/hero-480.webp 480w, assets/web/hero-720.webp 720w, assets/web/hero-933.webp 933w" sizes="(max-width: 900px) 110vw, 50vw" alt="Portrait of Humayun Kobir" width="933" height="1400" fetchpriority="high">
         </div>
       </div>
     </section>
@@ -83,11 +85,11 @@
           <article class="project reveal">
             <div class="project__media">
               <span class="tag">Kolpolok Technologies</span>
-              <img src="assets/screenshots/symlex_vpn_mobile_app_android.webp" alt="Symlex VPN Android app home screen" width="1080" height="1920" loading="lazy">
+              <img src="assets/screenshots/symlex_vpn_mobile_app_android-640.webp" srcset="assets/screenshots/symlex_vpn_mobile_app_android-360.webp 360w, assets/screenshots/symlex_vpn_mobile_app_android-640.webp 640w" sizes="300px" alt="Symlex VPN Android app home screen" width="640" height="1138" loading="lazy" decoding="async">
             </div>
             <div class="project__body">
               <div class="project__title">
-                <img src="assets/screenshots/ic_launcher-symlex.png" alt="" width="44" height="44" loading="lazy">
+                <img src="assets/screenshots/ic_launcher-symlex-132.webp" alt="" width="44" height="44" loading="lazy">
                 <h3 class="h3">Symlex VPN</h3>
               </div>
               <p class="small">A high-performance VPN application with multiple protocols and advanced features. I lead continuous improvement of Symlex VPN and its partner-facing SDK — performance optimization, code quality and new feature development.</p>
@@ -110,11 +112,11 @@
           <article class="project reveal">
             <div class="project__media">
               <span class="tag">Kolpolok Technologies</span>
-              <img src="assets/screenshots/rex_vpn_android_app.webp" alt="RexVPN Android app connection screen" width="1242" height="2208" loading="lazy">
+              <img src="assets/screenshots/rex_vpn_android_app-640.webp" srcset="assets/screenshots/rex_vpn_android_app-360.webp 360w, assets/screenshots/rex_vpn_android_app-640.webp 640w" sizes="300px" alt="RexVPN Android app connection screen" width="640" height="1138" loading="lazy" decoding="async">
             </div>
             <div class="project__body">
               <div class="project__title">
-                <img src="assets/screenshots/ic_launcher-rexvpn.png" alt="" width="44" height="44" loading="lazy">
+                <img src="assets/screenshots/ic_launcher-rexvpn-132.webp" alt="" width="44" height="44" loading="lazy">
                 <h3 class="h3">RexVPN</h3>
               </div>
               <p class="small">A privacy-first VPN app for Android phones and Android TV — secure, one-tap connections to global servers with a clean, focused experience on both the small and the big screen.</p>
@@ -137,11 +139,11 @@
           <article class="project reveal">
             <div class="project__media">
               <span class="tag">Kolpolok Technologies</span>
-              <img src="assets/screenshots/velisim_mobile_app_android.webp" alt="VeliSim Android app showing an eSIM data plan" width="333" height="592" loading="lazy">
+              <img src="assets/screenshots/velisim_mobile_app_android-333.webp" decoding="async" alt="VeliSim Android app showing an eSIM data plan" width="333" height="592" loading="lazy">
             </div>
             <div class="project__body">
               <div class="project__title">
-                <img src="assets/screenshots/ic_launcher-velisim.png" alt="" width="44" height="44" loading="lazy">
+                <img src="assets/screenshots/ic_launcher-velisim-132.webp" alt="" width="44" height="44" loading="lazy">
                 <h3 class="h3">VeliSim</h3>
               </div>
               <p class="small">An Android app that combines eSIM data plans and virtual phone number rental in one place — eSIM plans by country and region, and local numbers rented by country. Built as a multi-module Clean Architecture app: one app module on top of separate feature modules (esim, local-number) and four shared core modules (ui, network, database, common).</p>
@@ -165,11 +167,11 @@
           <article class="project reveal">
             <div class="project__media">
               <span class="tag tag--accent">Personal Project</span>
-              <img src="assets/screenshots/ummah_companion_mobile_app.webp" alt="Ummah Companion app showing prayer times" width="1080" height="1920" loading="lazy">
+              <img src="assets/screenshots/ummah_companion_mobile_app-640.webp" srcset="assets/screenshots/ummah_companion_mobile_app-360.webp 360w, assets/screenshots/ummah_companion_mobile_app-640.webp 640w" sizes="300px" alt="Ummah Companion app showing prayer times" width="640" height="1138" loading="lazy" decoding="async">
             </div>
             <div class="project__body">
               <div class="project__title">
-                <img src="assets/web/uc-logo.png" alt="" width="44" height="44" loading="lazy" style="background:#0f2a22">
+                <img src="assets/web/uc-logo-132.webp" alt="" width="44" height="44" loading="lazy" style="background:#0f2a22">
                 <h3 class="h3">Ummah Companion — Prayer Times</h3>
               </div>
               <p class="small">Prayer times, beautifully minimal. A live countdown to the next prayer with location-aware timings and Hijri dates. Shipped on Android, with a native iOS version built in Swift sharing the same design.</p>
@@ -192,7 +194,7 @@
           <article class="project reveal">
             <div class="project__media project__media--wide">
               <span class="tag tag--accent">Research</span>
-              <img src="assets/screenshots/iot_based_vehicle_licence_detection.png" alt="Model vehicles on a test track used for the automated vehicle detection prototype" width="600" height="400" loading="lazy">
+              <img src="assets/screenshots/iot_based_vehicle_licence_detection-600.webp" decoding="async" alt="Model vehicles on a test track used for the automated vehicle detection prototype" width="600" height="400" loading="lazy">
             </div>
             <div class="project__body">
               <h3 class="h3">Automated Vehicle Detection</h3>

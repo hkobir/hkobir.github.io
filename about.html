@@ -14,7 +14,9 @@
   <link rel="icon" href="assets/images/profile.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -67,7 +69,7 @@
 
     <div class="container reveal">
       <div class="about-photo">
-        <img src="assets/web/about.jpg" alt="Humayun Kobir in a grey blazer" width="1067" height="1600" loading="lazy">
+        <img src="assets/web/about-800.webp" srcset="assets/web/about-540.webp 540w, assets/web/about-800.webp 800w, assets/web/about-1066.webp 1066w" sizes="100vw" alt="Humayun Kobir in a grey blazer" width="1066" height="1600" loading="lazy" decoding="async">
       </div>
     </div>
 
