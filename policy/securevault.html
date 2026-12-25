@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureVault Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1a1d29; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 32px; }
+  .muted { color: #5b6275; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>SecureVault Privacy Policy</h1>
+<p class="muted">Effective date: 24 December 2026</p>
+
+<p>SecureVault is a password manager for Android, published by [DEVELOPER NAME] ("we"). This policy explains what happens to your information when you use the app.</p>
+
+<p><strong>The short version:</strong> everything you save in SecureVault stays encrypted on your phone. We have no servers, we do not collect your data, and we cannot read your vault. If you turn on backup, an encrypted copy goes to your own Google Drive, and only you hold the password to open it.</p>
+
+<h2>1. What you store in the app</h2>
+<p>You may save passwords, bank details, card details, identity documents (including photos you take or choose), addresses, Wi-Fi networks, notes and custom items. This data:</p>
+<ul>
+  <li>is stored only on your phone, in a database encrypted with AES-256;</li>
+  <li>is encrypted with a key that is protected by your master password (Argon2id), your fingerprint (held in the phone's secure hardware) and your recovery key;</li>
+  <li>is never sent to us or to anyone else by the app.</li>
+</ul>
+<p>Your master password, recovery key and fingerprint never leave your phone. SecureVault never sees your fingerprint itself; Android only tells the app whether it matched.</p>
+
+<h2>2. Google Drive backup (optional)</h2>
+<p>If you turn on backup and sign in with Google:</p>
+<ul>
+  <li>The app asks only for the <code>drive.appdata</code> permission. It can create, read and delete files in a hidden folder that belongs to SecureVault. It cannot see any other file in your Drive.</li>
+  <li>Before upload, the backup is encrypted on your phone with a key protected by a backup password that you choose. Google stores a file it cannot read, and so do we: we never receive it.</li>
+  <li>The app keeps up to the 5 newest backups and deletes older ones.</li>
+  <li>The app reads your Google account's email address and keeps it on your phone only, to show which account is connected. It is not sent to us.</li>
+</ul>
+<p>SecureVault's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use this information for advertising, we do not sell it, and no person at our company reads it.</p>
+<p>Google's handling of data in your Google account is covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+<h2>3. What we collect</h2>
+<p>Nothing. SecureVault has:</p>
+<ul>
+  <li>no account with us and no sign-up;</li>
+  <li>no analytics, tracking or advertising;</li>
+  <li>no crash reporting to us;</li>
+  <li>no servers of ours.</li>
+</ul>
+<p>The only network connection the app makes is to Google Drive, and only if you turn on backup.</p>
+<p>Google Play may give us anonymous, aggregated statistics (such as install counts and crash rates) under Google's own policies. These do not include anything you store in the app.</p>
+
+<h2>4. Phone permissions</h2>
+<ul>
+  <li><strong>Camera:</strong> to scan your recovery key's QR code and to photograph documents you choose to save. Photos are stored only inside the encrypted vault.</li>
+  <li><strong>Fingerprint / biometrics:</strong> to unlock the vault.</li>
+  <li><strong>Internet and network state:</strong> for Google Drive backup, and to wait for Wi-Fi if you choose "Wi-Fi only".</li>
+  <li><strong>Run at startup / keep awake:</strong> so the daily backup can run in the background.</li>
+</ul>
+
+<h2>5. Copying and exporting</h2>
+<p>When you copy a secret, it is marked as sensitive and cleared from the clipboard after the time you set (30 seconds by default). If you choose "Export as readable file", the app creates an unencrypted file and opens Android's share sheet; where that file goes is up to you. The app warns you before doing this and deletes its own temporary copy when the vault locks.</p>
+
+<h2>6. Keeping and deleting your data</h2>
+<ul>
+  <li>Your data stays on your phone until you delete it.</li>
+  <li><em>Settings › Erase vault</em> deletes all vault data and keys from the phone. Uninstalling the app does the same.</li>
+  <li>If you turn on <em>Erase after 10 wrong attempts</em>, the vault is erased after 10 wrong master passwords in a row.</li>
+  <li>Backups in Google Drive stay until you delete them. You can remove them in Google Drive on the web: <em>Settings › Manage apps › SecureVault › Delete hidden app data</em>. You can remove SecureVault's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+<p>Because we never receive your data, we cannot see, export, recover or delete it for you. If you lose your master password and your recovery key, nobody can open your vault, including us.</p>
+
+<h2>7. Children</h2>
+<p>SecureVault is not directed at children under 13, and we do not knowingly collect information from anyone.</p>
+
+<h2>8. Changes to this policy</h2>
+<p>If we change this policy, we will update this page and the effective date above. If a change affects how your data is handled, we will also say so in the app's release notes.</p>
+
+<h2>9. Contact</h2>
+<p>Orbit Labs<br>
+Email: <a href="mailto:hkobir10@gmail.com">[SUPPORT EMAIL]</a></p>
+
+</body>
+</html>
